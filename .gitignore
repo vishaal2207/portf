@@ -1,0 +1,10 @@
+.next
+node_modules
+out
+coverage
+.env
+.env.local
+.env.production
+.vercel
+.DS_Store
+*.log

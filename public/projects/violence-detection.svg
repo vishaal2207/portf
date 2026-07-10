@@ -1,0 +1,31 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050816"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="180" y1="140" x2="1020" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#g1)"/>
+  <circle cx="300" cy="170" r="190" fill="#22D3EE" fill-opacity="0.14"/>
+  <circle cx="930" cy="620" r="170" fill="#F97316" fill-opacity="0.12"/>
+  <rect x="120" y="120" width="960" height="560" rx="32" fill="#091120" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="160" y="160" width="420" height="460" rx="28" fill="#0D162C" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="610" y="160" width="430" height="460" rx="28" fill="#0D162C" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="190" y="192" width="180" height="18" rx="9" fill="url(#g2)"/>
+  <rect x="190" y="236" width="340" height="216" rx="22" fill="#081221" stroke="rgba(34,211,238,0.22)"/>
+  <path d="M220 402C250 366 288 348 330 352C368 356 402 376 438 412" stroke="#22D3EE" stroke-width="8" stroke-linecap="round"/>
+  <path d="M230 378C262 342 300 324 340 330C382 338 418 360 454 400" stroke="#F97316" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <rect x="190" y="480" width="130" height="90" rx="18" fill="#111B36"/>
+  <rect x="338" y="480" width="192" height="90" rx="18" fill="#111B36"/>
+  <rect x="640" y="194" width="214" height="18" rx="9" fill="url(#g2)"/>
+  <rect x="640" y="240" width="340" height="48" rx="16" fill="#0B1326"/>
+  <rect x="640" y="306" width="340" height="48" rx="16" fill="#0B1326"/>
+  <rect x="640" y="372" width="340" height="48" rx="16" fill="#0B1326"/>
+  <rect x="640" y="438" width="230" height="48" rx="16" fill="#0B1326"/>
+  <circle cx="930" cy="470" r="54" fill="#F97316" fill-opacity="0.2"/>
+  <text x="160" y="90" fill="white" fill-opacity="0.88" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Violence Detection System</text>
+</svg>
